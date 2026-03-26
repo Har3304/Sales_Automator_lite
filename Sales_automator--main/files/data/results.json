@@ -1,0 +1,107 @@
+[
+  {
+    "lead": "https://www.houstonroofingonline.com",
+    "url": "https://www.houstonroofingonline.com",
+    "source_type": "url",
+    "scraped_success": false,
+    "company_overview": "A roofing company specializing in residential and commercial properties.",
+    "core_product": "Roofing services",
+    "target_customer": "Individual homeowners and businesses in Houston area",
+    "b2b_qualified": "Yes",
+    "b2b_reasoning": "The company primarily targets individuals who require professional roof maintenance and repairs.",
+    "sales_questions": [
+      "What is your preferred roofing service? What type of property do you need help with?",
+      "Are there any specific areas or conditions that require attention?"
+    ]
+  },
+  {
+    "lead": "https://www.springhilllandscaping.com",
+    "url": "https://www.springhilllandscaping.com",
+    "source_type": "url",
+    "scraped_success": true,
+    "company_overview": "A landscaping company that offers home and commercial lawn maintenance.",
+    "core_product": "Lawn care services including stone edging around beds and plant, sod, and tree services.",
+    "target_customer": "Individual homeowners and commercial properties seeking professional lawn care.",
+    "b2b_qualified": "Yes",
+    "b2b_reasoning": "The company specializes in providing top-quality lawn care services tailored to different needs, making it suitable for both residential and commercial settings.",
+    "sales_questions": [
+      "What is your preferred level of service? What type of lawn do you need help with?",
+      "Are there any specific areas or concerns you have regarding your lawn?"
+    ]
+  },
+  {
+    "lead": "https://www.centraltexasbarkery.com",
+    "url": "https://www.centraltexasbarkery.com",
+    "source_type": "url",
+    "scraped_success": false,
+    "company_overview": "A wholesale barkery specializing in organic and sustainable products.",
+    "core_product": "Organic Barkets",
+    "target_customer": "Individuals interested in organic and sustainable food options",
+    "b2b_qualified": "Yes",
+    "b2b_reasoning": "The company caters to individuals seeking high-quality, environmentally friendly products.",
+    "sales_questions": [
+      "What is your preferred type of organic bark? What kind of sustainability do you prioritize? How do you ensure the quality of your products?"
+    ]
+  },
+  {
+    "lead": "https://www.denverlockandsafe.com",
+    "url": "https://www.denverlockandsafe.com",
+    "source_type": "url",
+    "scraped_success": true,
+    "company_overview": "A leading provider of lock opening services in Denver.",
+    "core_product": "Lock Opening Services",
+    "target_customer": "Individuals and businesses seeking professional lock installation, maintenance, and repair services.",
+    "b2b_qualified": "Yes",
+    "b2b_reasoning": "The company specializes in providing comprehensive lock solutions that cater to both residential and commercial needs.",
+    "sales_questions": [
+      "What types of locks do you offer?",
+      "How can I get my current locks fixed?",
+      "Are there any special considerations for electronic locks?"
+    ]
+  },
+  {
+    "lead": "https://www.redtruckbakery.com",
+    "url": "https://www.redtruckbakery.com",
+    "source_type": "url",
+    "scraped_success": true,
+    "company_overview": "A leading executive consulting firm specializing in business strategy and innovation.",
+    "core_product": "Executive consulting services focused on strategic planning, market analysis, and business development.",
+    "target_customer": "Businesses seeking to enhance their competitive edge through strategic thinking and execution.",
+    "b2b_qualified": "Yes",
+    "b2b_reasoning": "The company's focus on executive consulting aligns with the needs of both businesses and individuals looking to improve their business operations.",
+    "sales_questions": [
+      "What is your current business size?",
+      "Are you looking to expand your operations?"
+    ]
+  },
+  {
+    "lead": "https://www.bostonplumbing.com",
+    "url": "https://www.bostonplumbing.com",
+    "source_type": "url",
+    "scraped_success": true,
+    "company_overview": "A plumbing company providing residential and commercial plumbing services.",
+    "core_product": "Plumbing services including installation, repair, and maintenance of water heating systems, toilets, sinks, and other plumbing fixtures.",
+    "target_customer": "Individual homeowners and businesses in Boston area",
+    "b2b_qualified": "Yes",
+    "b2b_reasoning": "The company specializes in residential and commercial plumbing services, making it suitable for both individuals and businesses in Boston.",
+    "sales_questions": [
+      "What is your preferred plumbing service? What type of plumbing issues do you need help with?",
+      "Are there any specific brands or models that you recommend for your clients?"
+    ]
+  },
+  {
+    "lead": "https://www.piedmontmoving.com",
+    "url": "https://www.piedmontmoving.com",
+    "source_type": "url",
+    "scraped_success": true,
+    "company_overview": "A leading commercial moving services provider with a focus on San Jose, California.",
+    "core_product": "Commercial moving services",
+    "target_customer": "Businesses and individuals seeking efficient and secure storage solutions in the San Jose area.",
+    "b2b_qualified": "Yes",
+    "b2b_reasoning": "The company specializes in providing full-service commercial logistics and storage solutions, making it suitable for both businesses and individuals looking to secure and transport valuable assets.",
+    "sales_questions": [
+      "What is your business size?",
+      "Are you looking for a specialized moving service?"
+    ]
+  }
+]
